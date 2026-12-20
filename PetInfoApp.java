@@ -3,6 +3,8 @@ import java.awt.*;
 import java.awt.event.*;
 import java.sql.*;
 
+//petinfo app
+
 public class PetInfoApp extends JFrame implements ActionListener {
     JTextField breedField, ageField;
     JTextArea resultArea;
