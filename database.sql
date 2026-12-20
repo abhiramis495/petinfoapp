@@ -10,7 +10,7 @@ CREATE TABLE if not exists breed_info (
     PRIMARY KEY (breed, min_age, max_age)
 );
 
--- Example data for breed_info table:
+-- Example data for breed_info table - new comment:
 INSERT INTO breed_info (breed, min_age, max_age, diet_plan, feeding_schedule, vaccinations) VALUES
 -- 🐶 Dog Breeds
 ('Labrador', 0, 5, 'High protein diet', 'Twice a day', 'Parvovirus, Rabies, Distemper'),
